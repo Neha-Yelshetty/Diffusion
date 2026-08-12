@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "iosfwd": "cpp",
+        "iostream": "cpp",
+        "ostream": "cpp",
+        "vector": "cpp",
+        "string": "cpp",
+        "fstream": "cpp",
+        "sstream": "cpp",
+        "exception": "cpp"
+    },
+    "cmake.sourceDirectory": "/Users/nehayelshetty/Desktop/My computer/D/MS/ResearchAssistant/CodeBase/p3/headers/boost/safe_numerics"
+}
